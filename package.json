@@ -1,0 +1,23 @@
+{
+  "name": "goit-algo2-hw-02-docs",
+  "private": true,
+  "packageManager": "pnpm@10.12.2",
+  "pnpm": {
+    "overrides": {
+      "webpack": "5.105.0"
+    }
+  },
+  "scripts": {
+    "preinstall": "npx only-allow pnpm",
+    "setup:python": "uv --cache-dir .uv-cache sync --group dev --group docs",
+    "start": "uv --cache-dir .uv-cache run python main.py",
+    "test": "uv --cache-dir .uv-cache run python -m unittest discover -s tests -q",
+    "coverage:run": "uv --cache-dir .uv-cache run --group dev python -m coverage run -m unittest discover -s tests -q",
+    "coverage:report": "uv --cache-dir .uv-cache run --group dev python -m coverage report -m",
+    "coverage": "pnpm run coverage:run && pnpm run coverage:report",
+    "docs:api": "LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8 uv --cache-dir .uv-cache run --group docs sphinx-build -b html sphinx website/static/python-api",
+    "docs:start": "pnpm run docs:api && pnpm --dir website start",
+    "docs:build": "pnpm run docs:api && pnpm --dir website build",
+    "docs:serve": "pnpm --dir website serve"
+  }
+}

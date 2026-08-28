@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+website/node_modules/
+website/.docusaurus/
+website/build/
+website/static/python-api/
+.coverage
+coverage.xml
+htmlcov/
+.uv-cache/
+.pnpm-store/
+output/
+tmp/

@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "uv: sync",
+      "type": "shell",
+      "command": "pnpm run setup:python",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: install",
+      "type": "shell",
+      "command": "pnpm install",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: start",
+      "type": "shell",
+      "command": "pnpm start",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: test",
+      "type": "shell",
+      "command": "pnpm test",
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: coverage",
+      "type": "shell",
+      "command": "pnpm coverage",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: docs:start",
+      "type": "shell",
+      "command": "pnpm docs:start",
+      "problemMatcher": []
+    },
+    {
+      "label": "pnpm: docs:build",
+      "type": "shell",
+      "command": "pnpm docs:build",
+      "problemMatcher": []
+    }
+  ]
+}

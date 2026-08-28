@@ -1,0 +1,65 @@
+{
+  "editor.rulers": [88],
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimFinalNewlines": true,
+  "files.trimTrailingWhitespace": true,
+  "npm.packageManager": "pnpm",
+  "files.exclude": {
+    "**/.coverage": true,
+    "**/.pnpm-store": true,
+    "**/.uv-cache": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/htmlcov": true,
+    "node_modules": true,
+    "output": true,
+    "tmp": true,
+    "website/.docusaurus": true,
+    "website/build": true,
+    "website/node_modules": true,
+    "website/static/python-api": true
+  },
+  "search.exclude": {
+    "**/.pnpm-store": true,
+    "**/.uv-cache": true,
+    "**/.venv": true,
+    "**/__pycache__": true,
+    "**/htmlcov": true,
+    "node_modules": true,
+    "output": true,
+    "tmp": true,
+    "website/.docusaurus": true,
+    "website/build": true,
+    "website/node_modules": true,
+    "website/static/python-api": true
+  },
+  "[python]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.defaultFormatter": "ms-python.python"
+  },
+  "[javascript]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  },
+  "[json]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true
+  },
+  "[markdown]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "files.trimTrailingWhitespace": false
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestEnabled": true,
+  "python.testing.unittestArgs": [
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py"
+  ]
+}

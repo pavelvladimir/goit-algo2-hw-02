@@ -1,0 +1,26 @@
+[project]
+name = "goit-algo2-hw-02"
+version = "0.1.0"
+description = "Greedy and dynamic-programming solutions for GoIT Algorithms 2 homework 02."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "coverage>=7.10.0",
+]
+docs = [
+    "sphinx>=8.2.3",
+]
+
+[tool.coverage.run]
+source = ["goit_algo2_hw_02"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+exclude_lines = [
+    "if __name__ == .__main__.:",
+]

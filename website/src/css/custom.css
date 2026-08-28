@@ -1,0 +1,39 @@
+:root {
+  --ifm-color-primary: #355f4f;
+  --ifm-color-primary-dark: #2f5446;
+  --ifm-color-primary-darker: #2c4f42;
+  --ifm-color-primary-darkest: #244135;
+  --ifm-color-primary-light: #3b6a58;
+  --ifm-color-primary-lighter: #40705d;
+  --ifm-color-primary-lightest: #4d836d;
+  --ifm-background-color: #fbfffd;
+  --ifm-background-surface-color: #f4faf7;
+  --ifm-font-color-base: #1c2b24;
+  --ifm-heading-color: #132019;
+  --ifm-navbar-background-color: rgba(251, 255, 253, 0.9);
+  --ifm-code-background: rgba(83, 138, 113, 0.12);
+  --ifm-font-family-base: "Avenir Next", "Segoe UI", sans-serif;
+  --ifm-heading-font-family: "Avenir Next", "Gill Sans", "Trebuchet MS", sans-serif;
+}
+
+[data-theme="dark"] {
+  --ifm-color-primary: #9fd3bd;
+  --ifm-color-primary-dark: #89c9ae;
+  --ifm-color-primary-darker: #7dc4a6;
+  --ifm-color-primary-darkest: #5fad8b;
+  --ifm-color-primary-light: #b5dccb;
+  --ifm-color-primary-lighter: #c1e2d4;
+  --ifm-color-primary-lightest: #d8efe3;
+  --ifm-background-color: #101713;
+  --ifm-background-surface-color: #18211c;
+  --ifm-font-color-base: #e0ece6;
+  --ifm-heading-color: #f2fff9;
+  --ifm-navbar-background-color: rgba(16, 23, 19, 0.86);
+  --ifm-code-background: rgba(159, 211, 189, 0.1);
+}
+
+.navbar {
+  backdrop-filter: blur(12px);
+  background: var(--ifm-navbar-background-color);
+  border-bottom: 1px solid rgba(53, 95, 79, 0.08);
+}
